@@ -1,1 +1,2 @@
-# analysis-everpeak
+# analysis-everpeak  
+Se analizó un negocio de ventas online (e-commerce). Se identificó la distribución de precios, se detectaron outliers y se segmentaron clientes por volumen y método de pago. Se winsorizaron algunos outliers contrayéndolos  y se realizó segmentación según categorías de pago y volumen, y según edad y volumen para definir clientes junior y senior VIP, y clientes comunes. Para tal fin se importaron las librerías de pandas y numpy.  
